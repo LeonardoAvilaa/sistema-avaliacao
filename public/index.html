@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Avaliação de Serviços</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Avaliação de Qualidade</h1>
+        <form id="formAvaliacao">
+            <div id="perguntas"></div>
+            <div id="feedbackContainer" style="display: none;">
+                <label for="feedback">Comentários adicionais (opcional):</label>
+                <textarea id="feedback" name="feedback" rows="4"></textarea>
+                <button type="submit">Enviar Avaliação</button>
+            </div>
+        </form>
+        <p class="anonimo">
+            Sua avaliação espontânea é anônima, nenhuma informação pessoal é solicitada ou armazenada.
+        </p>
+        <div id="mensagem"></div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

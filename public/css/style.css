@@ -1,0 +1,269 @@
+/* ======== RESET ======== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ======== BODY ======== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #2c2c3e) fixed;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f0f0f0;
+    overflow: hidden;
+}
+
+/* ======== CONTAINER ======== */
+.container {
+    background: #2b2b3c;
+    padding: 30px 25px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* ======== SCROLL suave ======== */
+.container::-webkit-scrollbar {
+    width: 8px;
+}
+
+.container::-webkit-scrollbar-thumb {
+    background: #6b5a8c;
+    border-radius: 10px;
+}
+
+/* ======== HEADINGS ======== */
+h1 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #e0e0ff;
+}
+
+/* ======== PERGUNTAS ======== */
+.pergunta {
+    margin-bottom: 25px;
+    background: #3a3a50;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* ======== ESCALA ======== */
+.escala {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.escala label {
+    padding: 12px 18px;
+    border: 1px solid #7a5a9c;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #5a4b7c;
+    transition: all 0.2s ease;
+    font-size: 1rem;
+}
+
+.escala input {
+    margin-right: 6px;
+}
+
+.escala label:nth-child(1) {background: #4a3a5e;}
+.escala label:nth-child(2) {background: #56456b;}
+.escala label:nth-child(3) {background: #625077;}
+.escala label:nth-child(4) {background: #6e5b84;}
+.escala label:nth-child(5) {background: #7a6790;}
+.escala label:nth-child(6) {background: #86639d;}
+.escala label:nth-child(7) {background: #7a5aa5;}
+.escala label:nth-child(8) {background: #8261b0;}
+.escala label:nth-child(9) {background: #8a6ec0;}
+.escala label:nth-child(10) {background: #927ad0;}
+.escala label:nth-child(11) {background: #9a87e0;}
+
+
+/* ======== BUTTONS ======== */
+button,
+.btn {
+    display: block;
+    margin: 20px auto 0;
+    padding: 14px 32px;
+    /* maior para tablets */
+    font-size: 1.1em;
+    background: linear-gradient(145deg, #8a6ecb, #b08ee0);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.2s ease;
+}
+
+button:hover,
+.btn:hover {
+    background: linear-gradient(145deg, #b08ee0, #d0b0ff);
+    transform: translateY(-2px);
+}
+
+/* ======== LINKS ======== */
+a {
+    color: #b08ee0;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #d0b0ff;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* ======== FEEDBACK ======== */
+textarea {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #7a5a9c;
+    background: #3a3a50;
+    color: #f0f0f0;
+    resize: vertical;
+}
+
+/* ======== MENSAGEM FINAL ======== */
+#mensagem {
+    margin-top: 25px;
+    font-weight: bold;
+    text-align: center;
+    color: #a0ffa0;
+}
+
+/* ======== ANÔNIMO ======== */
+.anonimo {
+    font-size: 0.9em;
+    color: #aaa;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ======== GRAFICO ======== */
+.graficoMedidas {
+    margin-top: 30px;
+    color: aqua;
+}
+
+
+/* ----- Tablets ----- */
+@media (min-width: 600px) and (max-width: 900px) {
+    .container {
+        max-width: 80%;
+        padding: 35px;
+        max-height: 95vh;
+        /* aproveita mais altura */
+    }
+
+    h1 {
+        font-size: 2.3em;
+    }
+
+    .escala label {
+        font-size: 1.1em;
+        padding: 14px 22px;
+    }
+
+    button,
+    .btn {
+        font-size: 1.2em;
+        padding: 16px 36px;
+    }
+}
+
+/* ----- Tablets grandes ----- */
+@media (min-width: 900px) and (max-width: 1300px) {
+    .container {
+        max-width: 60%;
+        padding: 40px;
+        max-height: 85vh;
+    }
+
+    h1 {
+        font-size: 2.5em;
+    }
+
+    .escala {
+        gap: 14px;
+    }
+
+    .escala label {
+        font-size: 1.15em;
+        padding: 16px 24px;
+    }
+
+    button,
+    .btn {
+        font-size: 1.25em;
+    }
+}
+
+/* ----- Paisagem lateral ----- */
+@media (max-height: 600px) {
+    body {
+        align-items: flex-start;
+        padding-top: 20px;
+    }
+
+    .container {
+        max-height: 90vh;
+    }
+}
+
+/* ========================================================
+     DASHBOARD (tabelas grandes)
+   ======================================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th,
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #555;
+}
+
+/* evita que a tabela quebre em tablets */
+.dashboard-table-wrapper {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.dashboard-table-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.dashboard-table-wrapper::-webkit-scrollbar-thumb {
+    background: #6b5a8c;
+    border-radius: 10px;
+}
